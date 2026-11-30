@@ -23,24 +23,25 @@
       background-color: hsl(212, 45%, 89%);
     }
     
-    #main{
-      height: 100vh;
+    #index-main {
+      min-height: 100vh;
       display: flex;
       justify-content: center;
       align-items: center;
     }
-    #card{
-      
-      width:  300px;
+    #qr-card {
+      box-sizing: border-box;
+      width:  100%;
+      max-width: 350px;
       background-color: hsl(0, 0%, 100%);
       padding: 25px;
       border-radius: 15px;
       text-align: center;
       
     }
-    #summery {
+    #summeay {
       padding: 20px 10px;
-      font-size: 15px;
+      font-size: 0.9375rem;
     }
     img{
       border-radius: 15px;
@@ -48,9 +49,9 @@
       
     
     }
-    h3{
-      padding: 10px 30px;
-      font-weight:   700;
+    h1{
+      padding: 10px 00px;
+      font-weight:   400;
       color: hsl(218, 44%, 22%);
     }
     p {
@@ -60,23 +61,23 @@
   </style>
 </head>
 <body>
-<div id="main">
-  <div id="card">
+<main id="index-main">
+  <div id="qr-card">
     <div>
       <img src="./images/image-qr-code.png" alt="QR code" >
     </div>
     
-      <h3>
+      <h1>
       Improve your Front-end skills by building projects
-      </h3>
+      </h1>
   
-    <div id="summery">
+    <div id="summary">
       <p>
         Scan the QR code to visit front-end Mentor and take your coding skills to next level
       </p>
     </div>
   </div>
-</div>
+</main>
   
   
   <footer class="attribution">
